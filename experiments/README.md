@@ -1,3 +1,3 @@
-# Experiment registry
+# Experiments
 
-`registry-template.csv`는 공통 기록 양식의 초안입니다. 실제 작업 ID, 입력, 결과 및 비공개 링크는 팀 전용 저장소의 등록부에 보관하고, 공개 리뷰가 완료된 기록만 별도로 공유합니다. 현재 등록된 실험은 없습니다.
+[registry-template.csv](registry-template.csv)는 실험 기록용 양식입니다. 팀에서 필요한 항목을 자유롭게 보완하세요. 공개가 허용된 기록만 커밋합니다.

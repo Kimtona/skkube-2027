@@ -1,10 +1,6 @@
-# Shared AI agent instructions
+# AI Agent 공통 지침
 
-- Begin every project task by reading README.md, docs/PROBLEM.md, docs/PROTOCOL.md and relevant decisions.
-- Read the official challenge document before making claims about requirements. If unavailable, say so and request a copy from the authorized user. The official source takes precedence.
-- Distinguish verified requirements, hypotheses, planned work, and actual results. Never fabricate a run, metric, or citation.
-- Treat the repository, issues and PRs as public. Never store access keys, tokens, private links, unpublished inputs or raw outputs here. Only publish records cleared by the team and competition rules.
-- Do not submit Curieus jobs, spend credits, change shared settings, or delete results without explicit user approval. Read-only discovery is preferred initially.
-- Use a dedicated branch, make small changes, and request review before merging. Never force-push main.
-- Record configuration version, provenance, status, and limitations in the team's approved research record.
-- Do not treat an AI-generated interpretation as an official rule.
+1. 연구 관련 작업 전에 [문제 기준서](docs/PROBLEM.pdf)를 읽는다. PDF를 읽을 수 없으면 [공식 문제 페이지](https://tech.curieus.net/cube2027/problems?league=challenge)를 참조하거나 사용자에게 원문을 요청한다.
+2. 공식 문제의 조건과 실제 실험 결과를 우선하며, 가설과 결과를 구분한다.
+3. 팀원이 재현할 수 있도록 실험 조건과 결과를 기록한다.
+4. API Key 등 비밀 정보는 공개 저장소에 올리지 않는다. 비용이 발생하는 작업 제출 또는 공유 데이터 삭제는 사용자 확인 후 진행한다.
