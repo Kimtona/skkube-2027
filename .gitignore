@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific local and restricted files
+.env.*
+!.env.example
+.mcp.json
+.claude/settings.local.json
+credentials/
+secrets/
+private/
+data/
+results/
+artifacts/
+*.pem
+*.key
+.DS_Store
