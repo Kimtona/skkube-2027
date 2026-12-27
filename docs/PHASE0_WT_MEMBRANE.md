@@ -33,3 +33,7 @@
 - 비용이 발생하는 Curieus 작업 제출은 사전 확인을 받고, 미승인 데이터와 비밀 정보는 공개 GitHub에 올리지 않는다.
 
 현재 단계에서 예상되는 첫 PR은 일반적인 좌표 계산 및 합성 검증만 포함한다. 별도의 실제 모형/결과 데이터 및 분석 조건 검토 이후, 모델 및 막의 출처가 기록된 manifest를 이용해 WT 분석을 진행한다. 후속 후보 설계와 free-state 분석은 Phase 0의 결과를 검토한 뒤 별도 진행한다.
+
+## Stage 1 후속 진행
+
+[REFERENCE AUDIT](PHASE0_REFERENCE_AUDIT.md)에서 실제 공개 OPM/RCSB 좌표를 사용해 막 경계, 6AL5 CD19 대응과 1SY6 CD3εγ 대응(6JXR author f+g)을 수치 검토했다. 이 결과는 초기 reference와 정렬 방법의 근거를 제공하지만 WT ternary complex의 생물학적 검증은 아니다. CD19 막 연결 영역의 누락과 경계 뒤 CA 진단의 한계도 확인했다.

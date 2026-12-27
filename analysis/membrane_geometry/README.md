@@ -62,3 +62,7 @@ JSON manifest는 다음 필드를 요구한다. 위 demo가 완전한 예시 파
 5. 실제 WT 평가 및 민감도 분석 결과가 마련되어야 후보 분석 기준을 확정한다. 목표 거리로 WT를 보정하지 않는다.
 
 [Phase 0 프로토콜](../../docs/PHASE0_WT_MEMBRANE.md) 참조.
+
+## 실제 공개 reference audit (별도 Stage 1)
+
+OPM 원본 DUM 경계를 읽고, RCSB 원본과의 rigid transform 및 6AL5/1SY6 항원 결합 기준 구조와의 residue-match fit을 검토하는 `reference_audit` 모듈을 추가했다. 결과와 공개 입력 재현 명령은 [REFERENCE AUDIT](../../docs/PHASE0_REFERENCE_AUDIT.md)에 기록했다. 이는 **각 세포막의 독립적인 reference plane 검증**이며, 아직 WT ternary 공통 좌표계에서는 막 간격을 계산하지 않았다.
