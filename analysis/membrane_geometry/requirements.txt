@@ -1,0 +1,3 @@
+numpy>=1.26,<3
+# For mmCIF inputs (e.g. co-folding outputs); PDB-only evaluation needs NumPy.
+biopython>=1.83,<2
