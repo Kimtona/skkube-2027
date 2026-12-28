@@ -37,3 +37,7 @@
 ## Stage 1 후속 진행
 
 [REFERENCE AUDIT](PHASE0_REFERENCE_AUDIT.md)에서 실제 공개 OPM/RCSB 좌표를 사용해 막 경계, 6AL5 CD19 대응과 1SY6 CD3εγ 대응(6JXR author f+g)을 수치 검토했다. 이 결과는 초기 reference와 정렬 방법의 근거를 제공하지만 WT ternary complex의 생물학적 검증은 아니다. CD19 막 연결 영역의 누락과 경계 뒤 CA 진단의 한계도 확인했다.
+
+## Stage 2 후속 진행
+
+승인된 공식 WT 5-sample Boltz run의 모든 PDB 및 PAE 정보로 `wt_baseline`을 실제 실행했다. [WT 분석 프로토콜](PHASE0_WT_ANALYSIS.md)에 입력, 계산법, anchor 및 confidence 민감도, footprint 진단, 실제 막 거리로 간주할 수 없는 이유를 기록했다. 원본 모델 결과와 분석 수치는 별도 비공개 결과로 관리한다. 후보군 ranking은 아직 진행하지 않는다.

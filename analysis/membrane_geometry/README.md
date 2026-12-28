@@ -66,3 +66,7 @@ JSON manifest는 다음 필드를 요구한다. 위 demo가 완전한 예시 파
 ## 실제 공개 reference audit (별도 Stage 1)
 
 OPM 원본 DUM 경계를 읽고, RCSB 원본과의 rigid transform 및 6AL5/1SY6 항원 결합 기준 구조와의 residue-match fit을 검토하는 `reference_audit` 모듈을 추가했다. 결과와 공개 입력 재현 명령은 [REFERENCE AUDIT](../../docs/PHASE0_REFERENCE_AUDIT.md)에 기록했다. 이는 **각 세포막의 독립적인 reference plane 검증**이며, 아직 WT ternary 공통 좌표계에서는 막 간격을 계산하지 않았다.
+
+## Stage 2 — WT-only real-model analysis
+
+`wt_baseline` reads all five ranked PDB samples plus confidence summary, interface scores and PAE arrays from an official C04 WT Boltz result bundle. It verifies the four official FASTA sequences, uses the audited direct OPM mapping, and reports local gap/angle, Cα half-space, reference epitope footprint, and confidence/anchor sensitivity. See [WT analysis protocol](../../docs/PHASE0_WT_ANALYSIS.md) for invocation and limitations. This is a WT-specific exploratory adapter, not a variant-ranking or function-prediction pipeline.
